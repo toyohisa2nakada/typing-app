@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>タイピングアプリ集</title>
+    <style>
+        :root {
+            --bg: #f6f5f1;
+            --card: #ffffff;
+            --text: #1f2328;
+            --sub: #5f6368;
+            --line: #e3e1da;
+            --accent: #2f6f5e;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
+            line-height: 1.7;
+        }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 56px 24px 72px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin: 0 0 6px;
+            letter-spacing: 0.02em;
+        }
+
+        .lead {
+            color: var(--sub);
+            margin: 0 0 40px;
+        }
+
+        h2 {
+            font-size: 14px;
+            color: var(--sub);
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            margin: 40px 0 12px;
+        }
+
+        .cards {
+            display: grid;
+            gap: 12px;
+        }
+
+        a.card {
+            display: block;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 18px 20px;
+            color: inherit;
+            text-decoration: none;
+            transition: border-color .15s, transform .15s;
+        }
+
+        a.card:hover {
+            border-color: var(--accent);
+            transform: translateY(-1px);
+        }
+
+        .card .title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .card .desc {
+            margin-top: 4px;
+            color: var(--sub);
+            font-size: 14px;
+        }
+
+        footer {
+            margin-top: 56px;
+            font-size: 12px;
+            color: var(--sub);
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>タイピングアプリ集</h1>
+        <p class="lead">ローマ字入力の打ち方（「し」→ si / shi / ci など）をすべて受け付ける、ブラウザで動くタイピングゲームです。</p>
+
+        <h2>ゲーム</h2>
+        <div class="cards">
+            <a class="card" href="simple_typing_game/simple_typing_game.html">
+                <div class="title">シンプルタイピングゲーム</div>
+                <div class="desc">表示された文章をタイプするシンプルなゲーム。</div>
+            </a>
+            <a class="card" href="simple_typing_game/simple_typing_game_maker.html">
+                <div class="title">タイピングゲームメーカー</div>
+                <div class="desc">好きな文章でタイピングゲームを作り、URLで共有できます。</div>
+            </a>
+            <a class="card" href="typing_racing/typing_racing.html">
+                <div class="title">タイピングレーシング</div>
+                <div class="desc">過去の自分の記録（リプレイ）と競争するタイピングゲーム。</div>
+            </a>
+        </div>
+
+        <h2>開発ツール</h2>
+        <div class="cards">
+            <a class="card" href="tools/keygraph_visualizer/keygraph_visualizer.html">
+                <div class="title">キーグラフビジュアライザー</div>
+                <div class="desc">ひらがなから作られるローマ字入力のキーグラフを図で確認するツール。</div>
+            </a>
+        </div>
+
+        <footer>keygraph.js によるローマ字入力判定</footer>
+    </main>
+</body>
+
+</html>

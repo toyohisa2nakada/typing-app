@@ -1,0 +1,7 @@
+# ローカル保管用（GitHubには上げない）
+_local/
+
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini

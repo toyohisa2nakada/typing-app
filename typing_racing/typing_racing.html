@@ -1,0 +1,81 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="ja">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>typing racing</title>
+    <style>
+        #html_header {
+            display: none;
+            /* display: flex; */
+            justify-content: center;
+            align-items: center;
+            height: 80px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="html_header">
+        <input id="player_name" placeholder="名前(最大8文字)" maxlength="8">
+    </div>
+    <div id="typing"></div>
+</body>
+
+<script type="module">
+
+    const params = {
+        localStorage_keys: {
+            name: "typing_racing_name",
+        },
+    }
+
+    import { app } from "./app.mjs";
+
+    // url引数でタイプする文字が指定されているときに、それをdatasetにする。
+    let dataset = undefined;
+    if (location.search.length > 0) {
+        dataset = JSON.parse(decodeURIComponent(location.search.match(/^\??(.*)/)[1])).
+            map(e => ({ disp: e[1], str: e[0] }));
+        console.log(dataset);
+    }
+    app.init({
+        parent_elem: document.querySelector("#typing"),
+        enemies: [
+            // "websocket.0",
+            "localStorage.tm.0",
+            "localStorage.tm.1",
+
+            // "localStorage.created_date.-1",
+
+            // "localStorage.2",
+            // "localStorage.3",
+            // "localStorage.4",
+            // "localStorage.5",
+            // "localStorage.6",
+            // "localStorage.7",
+        ],
+        dataset,
+    });
+
+    const player_name_elem = document.querySelector("#player_name");
+    player_name_elem.value = localStorage.getItem(params.localStorage_keys.name) ?? "";
+    // update timer
+    const timer = (function (cb, msec) {
+        let timer_id = undefined;
+        return {
+            set: function () {
+                clearTimeout(timer_id);
+                timer_id = setTimeout(cb, msec);
+            },
+        }
+    })(() => {
+        localStorage.setItem(params.localStorage_keys.name, player_name_elem.value);
+        app.set_name(player_name_elem.value);
+    }, 5000);
+    player_name_elem.addEventListener("input", e => {
+        timer.set();
+    })
+</script>
+
+</html>
