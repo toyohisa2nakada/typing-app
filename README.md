@@ -2,16 +2,16 @@
 
 ブラウザで動くタイピングゲーム集です。ローマ字入力の複数の打ち方（例：「ひっしゅう」→ `hisshuu` / `hisshilyuu` / `hiltushilyuu` …）をすべて受け付けます。
 
-**公開ページ：https://toyohisa2nakada.github.io/typing-app/**
+**公開ページ：https://typing-app.pecode.com/**
 
 ## アプリ
 
 | アプリ | 内容 |
 | :--- | :--- |
-| [シンプルタイピングゲーム](https://toyohisa2nakada.github.io/typing-app/simple_typing_game/simple_typing_game.html) | 表示された文章をタイプする。URL引数でタイプする文章を指定できる |
-| [タイピングゲームメーカー](https://toyohisa2nakada.github.io/typing-app/simple_typing_game/simple_typing_game_maker.html) | 好きな文章と ひらがな を入力して、ゲームのURLを作る |
-| [タイピングレーシング](https://toyohisa2nakada.github.io/typing-app/typing_racing/typing_racing.html) | 過去の自分の記録（ブラウザの localStorage に保存）と競争する |
-| [キーグラフビジュアライザー](https://toyohisa2nakada.github.io/typing-app/tools/keygraph_visualizer/keygraph_visualizer.html) | ひらがな から作られるキーグラフ（DAG）を d3.js で可視化する開発ツール |
+| [シンプルタイピングゲーム](https://typing-app.pecode.com/simple_typing_game/simple_typing_game.html) | 表示された文章をタイプする。URL引数でタイプする文章を指定できる |
+| [タイピングゲームメーカー](https://typing-app.pecode.com/simple_typing_game/simple_typing_game_maker.html) | 好きな文章と ひらがな を入力して、ゲームのURLを作る |
+| [タイピングレーシング](https://typing-app.pecode.com/typing_racing/typing_racing.html) | 過去の自分の記録（ブラウザの localStorage に保存）と競争する |
+| [キーグラフビジュアライザー](https://typing-app.pecode.com/tools/keygraph_visualizer/keygraph_visualizer.html) | ひらがな から作られるキーグラフ（DAG）を d3.js で可視化する開発ツール |
 
 ## ローマ字入力判定ライブラリ keygraph.js
 
